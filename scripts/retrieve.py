@@ -5,7 +5,7 @@ path=Path("evidence.json")
 data=json.loads(path.read_text())
 today=datetime.date.today()
 start=today-datetime.timedelta(days=35)
-base='(spondylodiscitis OR "vertebral osteomyelitis" OR "spinal implant infection" OR "spinal infection" OR "spine surgery infection" OR "spinal surgical site infection" OR "spinal epidural abscess")'
+base='(TITLE_ABS:spondylodiscitis OR TITLE_ABS:discitis OR TITLE_ABS:"vertebral osteomyelitis" OR TITLE_ABS:"spinal infection" OR TITLE_ABS:"spinal infections" OR TITLE_ABS:"spinal epidural abscess" OR ((TITLE_ABS:spine OR TITLE_ABS:spinal OR TITLE_ABS:vertebral) AND (TITLE_ABS:"surgical site infection" OR TITLE_ABS:"implant infection" OR TITLE_ABS:"postoperative infection" OR TITLE_ABS:"deep wound infection" OR TITLE_ABS:"infection prevention" OR (TITLE_ABS:infection AND (TITLE_ABS:instrumentation OR TITLE_ABS:biofilm OR TITLE_ABS:prophylaxis OR TITLE_ABS:phage)))))'
 query=f'{base} AND FIRST_PDATE:[{start} TO {today}]'
 records=[]
 cursor="*"
@@ -22,7 +22,7 @@ for page in range(10):
 else:
     raise RuntimeError("Search exceeds pagination cap; no partial update committed")
 existing=data.get("articles",[])
-seen={str(a["id"]).lower() for a in existing}
+seen={str(v).lower() for a in existing for v in (a["id"], a.get("doi"), "PMID "+str(a["pmid"]) if a.get("pmid") else None) if v}
 for r in records:
     doi=r.get("doi")
     pmid=r.get("pmid")
@@ -38,8 +38,9 @@ for r in records:
     elif any(x in t for x in ("diagnos","biopsy","sequencing","culture","imaging")): cat="Diagnostics"
     elif any(x in t for x in ("implant","hardware","instrumentation","metalwork")): cat="Metalwork"
     elif any(x in t for x in ("surgery","surgical","debridement")): cat="Surgery"
-    else: cat="Native infection"
-    existing.append({"id":key,"title":title,"date":r.get("firstPublicationDate") or r.get("pubYear") or "Unknown","journal":r.get("journalTitle") or r.get("journalInfo",{}).get("journal",{}).get("title") or "Source metadata pending","category":cat,"status":"Automatically discovered · relevance and appraisal pending","summary":"Newly indexed candidate publication. Open the original source to assess relevance and findings.","critique":"Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.","url":"https://doi.org/"+doi if doi else "https://pubmed.ncbi.nlm.nih.gov/"+pmid+"/"})
+    elif any(x in t for x in ("spondylodiscitis","discitis","vertebral osteomyelitis")): cat="Native infection"
+    else: cat="Research"
+    existing.append({"id":key,"doi":doi,"pmid":pmid,"publication_types":r.get("pubTypeList",{}).get("pubType",[]),"source":"Europe PMC","title":title,"date":r.get("firstPublicationDate") or r.get("pubYear") or "Unknown","journal":r.get("journalTitle") or r.get("journalInfo",{}).get("journal",{}).get("title") or "Source metadata pending","category":cat,"status":"Automatically discovered · relevance and appraisal pending","summary":"Newly indexed candidate publication. Open the original source to assess relevance and findings.","critique":"Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.","url":"https://doi.org/"+doi if doi else "https://pubmed.ncbi.nlm.nih.gov/"+pmid+"/"})
     seen.add(key.lower())
     if pmid: seen.add("pmid "+pmid)
 data.update(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),articles=existing)
