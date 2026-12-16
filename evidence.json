@@ -1,0 +1,27 @@
+{
+  "updated": null,
+  "articles": [
+    {
+      "id": "10.1016/S0140-6736(14)61233-2",
+      "title": "Six weeks versus 12 weeks of antibiotic therapy for pyogenic vertebral osteomyelitis",
+      "date": "2015",
+      "journal": "The Lancet",
+      "category": "Native infection",
+      "status": "Foundational reading · appraisal provisional",
+      "summary": "Randomised non-inferiority trial comparing antibiotic treatment durations in pyogenic vertebral osteomyelitis.",
+      "critique": "Assess the non-inferiority margin, eligibility, pathogen subgroups and applicability to retained spinal implants before applying findings.",
+      "url": "https://doi.org/10.1016/S0140-6736(14)61233-2"
+    },
+    {
+      "id": "10.1093/cid/civ482",
+      "title": "IDSA clinical practice guideline for native vertebral osteomyelitis in adults",
+      "date": "2015",
+      "journal": "Clinical Infectious Diseases",
+      "category": "Guidelines",
+      "status": "Foundational guidance · currency check pending",
+      "summary": "Reference guideline for adult native vertebral osteomyelitis.",
+      "critique": "Historical guideline; compare with subsequent trials and international surgical recommendations. Not an implant-specific guideline.",
+      "url": "https://doi.org/10.1093/cid/civ482"
+    }
+  ]
+}
