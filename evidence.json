@@ -1,5 +1,5 @@
 {
-  "updated": null,
+  "updated": "2026-12-16T08:37:56+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -22,6 +22,942 @@
       "summary": "Reference guideline for adult native vertebral osteomyelitis.",
       "critique": "Historical guideline; compare with subsequent trials and international surgical recommendations. Not an implant-specific guideline.",
       "url": "https://doi.org/10.1093/cid/civ482"
+    },
+    {
+      "id": "10.1016/j.jcot.2026.103647",
+      "doi": "10.1016/j.jcot.2026.103647",
+      "pmid": "43129169",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "A narrative review of the use of instrumentation in the setting of primary pyogenic spinal infections.",
+      "date": "2026-11-13",
+      "journal": "Journal of clinical orthopaedics and trauma",
+      "category": "Metalwork",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jcot.2026.103647"
+    },
+    {
+      "id": "10.2106/jbjs.rvw.26.00178",
+      "doi": "10.2106/jbjs.rvw.26.00178",
+      "pmid": "43019561",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Urinary Tract Infection, Asymptomatic Bacteriuria, and Perioperative Decision-Making in Spine Surgery.",
+      "date": "2026-11-12",
+      "journal": "JBJS reviews",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2106/jbjs.rvw.26.00178"
+    },
+    {
+      "id": "10.5194/jbji-11-715-2026",
+      "doi": "10.5194/jbji-11-715-2026",
+      "pmid": "43068347",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Concomitant infective endocarditis in vertebral osteomyelitis and other spinal infections: a retrospective cohort study.",
+      "date": "2026-11-17",
+      "journal": "Journal of bone and joint infection",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.5194/jbji-11-715-2026"
+    },
+    {
+      "id": "10.13107/jocr.2026.v16.i12.8728",
+      "doi": "10.13107/jocr.2026.v16.i12.8728",
+      "pmid": "43163352",
+      "publication_types": [
+        "Editorial"
+      ],
+      "source": "Europe PMC",
+      "title": "Twenty Years in the Trenches: Reflections on the Management of Spinal Infections.",
+      "date": "2026-12-01",
+      "journal": "Journal of orthopaedic case reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.13107/jocr.2026.v16.i12.8728"
+    },
+    {
+      "id": "10.14444/8998",
+      "doi": "10.14444/8998",
+      "pmid": "43085978",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Triple Antibiotic Prophylaxis and Revision Risk in Adult Spinal Deformity Surgery: A Propensity Score-Matched Analysis.",
+      "date": "2026-11-25",
+      "journal": "International journal of spine surgery",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.14444/8998"
+    },
+    {
+      "id": "10.1177/21925682261507650",
+      "doi": "10.1177/21925682261507650",
+      "pmid": "43014267",
+      "publication_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "The Role of the AO Spine Primary Infection Classification in Evaluating Medical and Surgical Management: A Narrative Review.",
+      "date": "2026-11-11",
+      "journal": "Global spine journal",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/21925682261507650"
+    },
+    {
+      "id": "10.3928/01477447-20261001-02",
+      "doi": "10.3928/01477447-20261001-02",
+      "pmid": "43042940",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Anterior Cervical Diskectomy and Fusion Complicated by &lt;i&gt;Salmonella&lt;/i&gt; Infection: A Case Report.",
+      "date": "2026-11-17",
+      "journal": "Orthopedics",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3928/01477447-20261001-02"
+    },
+    {
+      "id": "10.7759/cureus.120682",
+      "doi": "10.7759/cureus.120682",
+      "pmid": "43144411",
+      "publication_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Surgical Site Infection After Spinal Surgery: A Systematic Review of Surgical Techniques, Risk Factors, Prophylaxis, and Management.",
+      "date": "2026-12-04",
+      "journal": "Cureus",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.120682"
+    },
+    {
+      "id": "10.1016/j.ijid.2026.109245",
+      "doi": "10.1016/j.ijid.2026.109245",
+      "pmid": "43020259",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Vertebral osteomyelitis in adults: a Danish multicenter observational cohort study (DASPODISC).",
+      "date": "2026-11-13",
+      "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijid.2026.109245"
+    },
+    {
+      "id": "10.1016/j.jbspin.2026.106125",
+      "doi": "10.1016/j.jbspin.2026.106125",
+      "pmid": "42665156",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Long-term sequelae in patients with spondylodiscitis: A restrospective study of 215 patients.",
+      "date": "2026-11-21",
+      "journal": "Joint bone spine",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jbspin.2026.106125"
+    },
+    {
+      "id": "10.21203/rs.3.rs-11095491/v1",
+      "doi": "10.21203/rs.3.rs-11095491/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Clinical characteristics and outcomes by vascular access type in hemodialysis patients undergoing surgery for spondylodiscitis: a retrospective cohort study",
+      "date": "2026-11-12",
+      "journal": "Source metadata pending",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11095491/v1"
+    },
+    {
+      "id": "10.1371/journal.pone.0363427",
+      "doi": "10.1371/journal.pone.0363427",
+      "pmid": "43077464",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Topical vancomycin powder and surgical site infection in cranial and spinal surgery: A prospective cohort study from Pakistan.",
+      "date": "2026-11-24",
+      "journal": "PloS one",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1371/journal.pone.0363427"
+    },
+    {
+      "id": "10.3389/fmed.2026.1987781",
+      "doi": "10.3389/fmed.2026.1987781",
+      "pmid": "43134507",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "A possible \"central-to-peripheral\" seeding pattern in methicillin-susceptible staphylococcus aureus spinal epidural abscess with silent onset and multifocal muscular abscesses: a case report.",
+      "date": "2026-11-19",
+      "journal": "Frontiers in medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fmed.2026.1987781"
+    },
+    {
+      "id": "10.3390/jcm15239358",
+      "doi": "10.3390/jcm15239358",
+      "pmid": "43175310",
+      "publication_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Failures and Complications After Thoracic and Lumbar Transpedicular Stabilisation: A Narrative Review.",
+      "date": "2026-11-28",
+      "journal": "Journal of clinical medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/jcm15239358"
+    },
+    {
+      "id": "10.1136/rapm-2026-108428",
+      "doi": "10.1136/rapm-2026-108428",
+      "pmid": "43126636",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Lumbar epidural abscess complicated by vertebral osteomyelitis following the MILD procedure.",
+      "date": "2026-12-02",
+      "journal": "Regional anesthesia and pain medicine",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/rapm-2026-108428"
+    },
+    {
+      "id": "10.1136/bmjno-2026-001583",
+      "doi": "10.1136/bmjno-2026-001583",
+      "pmid": "43047943",
+      "publication_types": [
+        "brief-report",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Spinal toxoplasmosis presents as myelitis in a patient with systemic lupus erythematosus and immunosuppression: a case report.",
+      "date": "2026-11-12",
+      "journal": "BMJ neurology open",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bmjno-2026-001583"
+    },
+    {
+      "id": "10.1093/omcr/omag227",
+      "doi": "10.1093/omcr/omag227",
+      "pmid": "43146122",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "Incidental detection of presumed infectious spondylodiscitis on cardiac MRI: the value of extra-cardiac assessment.",
+      "date": "2026-12-06",
+      "journal": "Oxford medical case reports",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1093/omcr/omag227"
+    },
+    {
+      "id": "10.1016/j.spinee.2026.11.020",
+      "doi": "10.1016/j.spinee.2026.11.020",
+      "pmid": "43085586",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Hydrogen Peroxide Fogging of the Operating Room is Associated with a Reduction of Deep Spinal Surgical Site Infections in Pediatric Scoliosis Patients Undergoing Posterior Spinal Fusion: A Quality Improvement Project.",
+      "date": "2026-11-25",
+      "journal": "The spine journal : official journal of the North American Spine Society",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.spinee.2026.11.020"
+    },
+    {
+      "id": "10.1016/j.spinee.2026.11.004",
+      "doi": "10.1016/j.spinee.2026.11.004",
+      "pmid": "43033832",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Intervertebral disc versus vertebral body as the percutaneous sample site for pyogenic spondylodiscitis: which yields a higher microbiological diagnosis? A prospective study.",
+      "date": "2026-11-14",
+      "journal": "The spine journal : official journal of the North American Spine Society",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.spinee.2026.11.004"
+    },
+    {
+      "id": "10.7759/cureus.120435",
+      "doi": "10.7759/cureus.120435",
+      "pmid": "43115592",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "Beyond The Fall: Spondylodiscitis With Intradiscal Abscess in a Neurologically Intact Child.",
+      "date": "2026-11-29",
+      "journal": "Cureus",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.120435"
+    },
+    {
+      "id": "10.1007/s43390-026-01594-6",
+      "doi": "10.1007/s43390-026-01594-6",
+      "pmid": "43037926",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Pelvic fixation and risk of deep infection in spinal deformity surgery: a comorbidity-aware, matched cohort study.",
+      "date": "2026-11-16",
+      "journal": "Spine deformity",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s43390-026-01594-6"
+    },
+    {
+      "id": "10.1097/bpo.0000000000003541",
+      "doi": "10.1097/bpo.0000000000003541",
+      "pmid": "43138573",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Penicillin Allergy Labels and Selection of Surgical Antibiotic Prophylaxis in Pediatric Spinal Fusion.",
+      "date": "2026-12-07",
+      "journal": "Journal of pediatric orthopedics",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/bpo.0000000000003541"
+    },
+    {
+      "id": "10.14444/9011",
+      "doi": "10.14444/9011",
+      "pmid": "43161079",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "A Silk Fibroin Dressing Technique for Cyanoacrylate-Free Incision Management in Spine Surgery: Technical Report and Initial Case Series.",
+      "date": "2026-12-09",
+      "journal": "International journal of spine surgery",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.14444/9011"
+    },
+    {
+      "id": "10.1007/s11701-026-04242-3",
+      "doi": "10.1007/s11701-026-04242-3",
+      "pmid": "43102518",
+      "publication_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Remote robotic surgery for orthopedic trauma and spinal procedures: a systematic review and meta-analysis.",
+      "date": "2026-11-27",
+      "journal": "Journal of robotic surgery",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s11701-026-04242-3"
+    },
+    {
+      "id": "10.1080/02688697.2026.2764170",
+      "doi": "10.1080/02688697.2026.2764170",
+      "pmid": "43049309",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Long-term feasibility of permanent antibiotic-impregnated PMMA cement cages for lumbosacral pyogenic spondylodiscitis.",
+      "date": "2026-11-18",
+      "journal": "British journal of neurosurgery",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/02688697.2026.2764170"
+    },
+    {
+      "id": "10.1016/j.spinee.2026.11.022",
+      "doi": "10.1016/j.spinee.2026.11.022",
+      "pmid": "43085587",
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Intrawound Vancomycin Powder for Preventing Surgical Site Infection After Spine Surgery: An Umbrella Review of Evidence Quality, Overlap, and Conflicting Conclusions.",
+      "date": "2026-11-25",
+      "journal": "The spine journal : official journal of the North American Spine Society",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.spinee.2026.11.022"
+    },
+    {
+      "id": "10.3389/fpubh.2026.1979233",
+      "doi": "10.3389/fpubh.2026.1979233",
+      "pmid": "43104855",
+      "publication_types": [
+        "research-article",
+        "Validation Study",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Development and validation of an early warning model for secondary spinal epidural abscess in pyogenic spondylitis based on interpretable machine learning: a single-center retrospective cohort study.",
+      "date": "2026-11-13",
+      "journal": "Frontiers in public health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fpubh.2026.1979233"
+    },
+    {
+      "id": "10.3928/01477447-20261030-01",
+      "doi": "10.3928/01477447-20261030-01",
+      "pmid": "43042939",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Surgical Site Infection After Posterolateral Lumbar Fusion: Incidence and Risk Factors in a Nationwide Database.",
+      "date": "2026-11-17",
+      "journal": "Orthopedics",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3928/01477447-20261030-01"
+    },
+    {
+      "id": "10.1080/21505594.2026.2733374",
+      "doi": "10.1080/21505594.2026.2733374",
+      "pmid": "43070250",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Infection of Enterovirus D68 clinical isolates in a neonatal mouse model: Viral kinetics, tissue tropism and histopathology.",
+      "date": "2026-11-23",
+      "journal": "Virulence",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/21505594.2026.2733374"
+    },
+    {
+      "id": "10.3390/antibiotics15111128",
+      "doi": "10.3390/antibiotics15111128",
+      "pmid": "43090170",
+      "publication_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Antibiotic Duration and Suppressive Antimicrobial Therapy After DAIR for Early Postoperative Spinal Implant Infection in Adults: A Systematic Review and Meta-Analysis.",
+      "date": "2026-11-12",
+      "journal": "Antibiotics (Basel, Switzerland)",
+      "category": "Metalwork",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/antibiotics15111128"
+    },
+    {
+      "id": "10.1055/a-2820-7898",
+      "doi": "10.1055/a-2820-7898",
+      "pmid": "43039009",
+      "publication_types": [
+        "Journal Article",
+        "English Abstract"
+      ],
+      "source": "Europe PMC",
+      "title": "[Osteoarticular Infections].",
+      "date": "2026-11-16",
+      "journal": "Deutsche medizinische Wochenschrift (1946)",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1055/a-2820-7898"
+    },
+    {
+      "id": "10.1016/j.spinee.2026.11.029",
+      "doi": "10.1016/j.spinee.2026.11.029",
+      "pmid": "43098430",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Impact of Intraoperative 0.05% Chlorhexidine Gluconate (CHG) Irrigation on the Incidence of Surgical Site Infections during Posterior Thoracolumbar Spine Surgery.",
+      "date": "2026-11-26",
+      "journal": "The spine journal : official journal of the North American Spine Society",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.spinee.2026.11.029"
+    },
+    {
+      "id": "10.1177/21925682261517751",
+      "doi": "10.1177/21925682261517751",
+      "pmid": "43186093",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Reliability Analysis of the Modified Spinal Instability Spondylodiscitis Score (mSISS) by a Worldwide Group of Spine Surgeons.",
+      "date": "2026-12-14",
+      "journal": "Global spine journal",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/21925682261517751"
+    },
+    {
+      "id": "10.3389/fnut.2026.1932587",
+      "doi": "10.3389/fnut.2026.1932587",
+      "pmid": "43128637",
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Association of preoperative objective nutritional indices with postoperative adverse events after routine spinal surgery: a systematic review and meta-analysis.",
+      "date": "2026-11-18",
+      "journal": "Frontiers in nutrition",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fnut.2026.1932587"
+    },
+    {
+      "id": "10.21203/rs.3.rs-10956980/v1",
+      "doi": "10.21203/rs.3.rs-10956980/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Effect of a Single Preoperative Dose of Intravenous Dexamethasone on Early Recovery After Minimally Invasive Transforaminal Lumbar Interbody Fusion: A Randomized Double-Blind Placebo-Controlled Trial",
+      "date": "2026-12-08",
+      "journal": "Source metadata pending",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-10956980/v1"
+    },
+    {
+      "id": "10.1097/aln.0000000000006432",
+      "doi": "10.1097/aln.0000000000006432",
+      "pmid": "43186111",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Deep Spinal Infection after Epidural Injection: Comment.",
+      "date": "2026-12-11",
+      "journal": "Anesthesiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/aln.0000000000006432"
+    },
+    {
+      "id": "10.1097/aln.0000000000006433",
+      "doi": "10.1097/aln.0000000000006433",
+      "pmid": "43186112",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Deep Spinal Infection after Epidural Injection: Reply.",
+      "date": "2026-12-11",
+      "journal": "Anesthesiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/aln.0000000000006433"
+    },
+    {
+      "id": "10.1097/brs.0000000000005934",
+      "doi": "10.1097/brs.0000000000005934",
+      "pmid": "43043883",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Number of Surgical Levels, Rather Than Frailty or JOA Score, Is Associated With Spine-Specific Complications After Adjustment for Surgical Region.",
+      "date": "2026-11-16",
+      "journal": "Spine",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1097/brs.0000000000005934"
+    },
+    {
+      "id": "10.1093/ofid/ofag780",
+      "doi": "10.1093/ofid/ofag780",
+      "pmid": "43135643",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Facet Joint Septic Arthritis: A 26-Year Mayo Clinic Experience.",
+      "date": "2026-11-24",
+      "journal": "Open forum infectious diseases",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1093/ofid/ofag780"
+    },
+    {
+      "id": "10.3389/fped.2026.1982255",
+      "doi": "10.3389/fped.2026.1982255",
+      "pmid": "43128715",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Case Report: Meningitis caused by extended-spectrum beta-lactamase-producing &lt;i&gt;Escherichia coli&lt;/i&gt; complicated by suspected neurogenic-type lower-urinary-tract dysfunction in an infant.",
+      "date": "2026-11-18",
+      "journal": "Frontiers in pediatrics",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fped.2026.1982255"
+    },
+    {
+      "id": "10.1016/j.spinee.2026.11.023",
+      "doi": "10.1016/j.spinee.2026.11.023",
+      "pmid": "43078320",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Impact of complete resident absence on perioperative outcomes in spine surgery: a retrospective cohort study using the 2024 South Korean medical crisis as a natural experiment.",
+      "date": "2026-11-24",
+      "journal": "The spine journal : official journal of the North American Spine Society",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.spinee.2026.11.023"
+    },
+    {
+      "id": "PMID 43101802",
+      "doi": null,
+      "pmid": "43101802",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Cervical vertebral osteomyelitis mimicking neoplasia in a dog: Successful surgical management and diagnostic challenges.",
+      "date": "2026-12-01",
+      "journal": "The Canadian veterinary journal = La revue veterinaire canadienne",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101802/"
+    },
+    {
+      "id": "10.1007/s00590-026-05028-x",
+      "doi": "10.1007/s00590-026-05028-x",
+      "pmid": "43018762",
+      "publication_types": [
+        "Multicenter Study",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Surgical outcomes of single-stage posterior debridement combined with titanium mesh cage reconstruction and bone grafting for spinal infection after vertebral augmentation: a multicenter study.",
+      "date": "2026-11-12",
+      "journal": "European journal of orthopaedic surgery & traumatology : orthopedie traumatologie",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s00590-026-05028-x"
+    },
+    {
+      "id": "10.2196/93326",
+      "doi": "10.2196/93326",
+      "pmid": "43097716",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Integrating Multidimensional Clinical Data to Develop a Visual Nomogram for Individualized Prediction of Postinfectious Bone Loss in Patients With Spinal Infection: Retrospective Cohort Study.",
+      "date": "2026-11-26",
+      "journal": "Journal of medical Internet research",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.2196/93326"
+    },
+    {
+      "id": "10.1128/aem.01151-26",
+      "doi": "10.1128/aem.01151-26",
+      "pmid": "43071366",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Characterization and heterologous expression of surface polysaccharides from pathogenic &lt;i&gt;Enterococcus cecorum&lt;/i&gt;.",
+      "date": "2026-11-23",
+      "journal": "Applied and environmental microbiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1128/aem.01151-26"
+    },
+    {
+      "id": "10.1053/j.jfas.2026.11.007",
+      "doi": "10.1053/j.jfas.2026.11.007",
+      "pmid": "43057663",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Functional reconstruction of paralytic foot deformities using tendon transfer and sequential soft-tissue release techniques: A retrospective case series of 500 patients.",
+      "date": "2026-11-19",
+      "journal": "The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1053/j.jfas.2026.11.007"
+    },
+    {
+      "id": "10.1016/j.remnie.2026.500359",
+      "doi": "10.1016/j.remnie.2026.500359",
+      "pmid": "43025497",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Molecular imaging in chronic osteoarticular infection: from bone scintigraphy to [&lt;sup&gt;18&lt;/sup&gt;F]FDG PET.",
+      "date": "2026-11-13",
+      "journal": "Revista espanola de medicina nuclear e imagen molecular",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.remnie.2026.500359"
+    },
+    {
+      "id": "10.4103/jcvjs.jcvjs_180_26",
+      "doi": "10.4103/jcvjs.jcvjs_180_26",
+      "pmid": "43151820",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "The outcome of percutaneous laser disc decompression in lumbar disc herniation.",
+      "date": "2026-11-20",
+      "journal": "Journal of craniovertebral junction & spine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.4103/jcvjs.jcvjs_180_26"
+    },
+    {
+      "id": "10.1016/j.jiph.2026.103424",
+      "doi": "10.1016/j.jiph.2026.103424",
+      "pmid": "43077783",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Risk of infectious spondylitis after tirzepatide versus semaglutide initiation in adults with type 2 diabetes: A multinational real-world active-comparator cohort study.",
+      "date": "2026-11-20",
+      "journal": "Journal of infection and public health",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.jiph.2026.103424"
+    },
+    {
+      "id": "10.1007/s00234-026-04283-3",
+      "doi": "10.1007/s00234-026-04283-3",
+      "pmid": "43155312",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Efficacy of percutaneous laser disc decompression using ho: YAG laser for contained lumbar intervertebral disc herniation: a 2-year follow-up study.",
+      "date": "2026-12-09",
+      "journal": "Neuroradiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s00234-026-04283-3"
+    },
+    {
+      "id": "10.1007/s00259-026-08306-2",
+      "doi": "10.1007/s00259-026-08306-2",
+      "pmid": "43097146",
+      "publication_types": [
+        "Multicenter Study",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "[&lt;sup&gt;18&lt;/sup&gt;F]FDG‑PET/CT screening in infective endocarditis detects both symptomatic and asymptomatic extracardiac lesions of clinical relevance.",
+      "date": "2026-11-26",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1007/s00259-026-08306-2"
+    },
+    {
+      "id": "10.21203/rs.3.rs-11373152/v1",
+      "doi": "10.21203/rs.3.rs-11373152/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Fatal Holospinal Epidural Abscess: A Case Report",
+      "date": "2026-11-12",
+      "journal": "Source metadata pending",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11373152/v1"
+    },
+    {
+      "id": "10.3389/fmed.2026.1919491",
+      "doi": "10.3389/fmed.2026.1919491",
+      "pmid": "43100867",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "HIV-brucellosis coinfection in a pastoral region of China: clinical features, diagnosis, and management in a seven-patient case series.",
+      "date": "2026-11-12",
+      "journal": "Frontiers in medicine",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fmed.2026.1919491"
     }
   ]
 }
