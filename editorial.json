@@ -1,0 +1,43 @@
+{
+  "articles": [
+    {
+      "id": "10.1016/S0140-6736(14)61233-2",
+      "pmid": "25468170",
+      "title": "Six versus twelve weeks: the foundational native vertebral osteomyelitis trial",
+      "date": "2015-03-07",
+      "journal": "The Lancet",
+      "category": "Native infection",
+      "review_state": "ai-appraised",
+      "status": "AI-appraised · abstract-level review · not clinician validated",
+      "summary": "Open-label randomised non-inferiority trial comparing six and twelve weeks of antibiotics in pyogenic vertebral osteomyelitis. Results support six weeks in the trial population.",
+      "critique": "Open-label design and non-inferiority framework warrant scrutiny. Full protocol, subgroup precision and risk of bias have not been formally assessed in this brief. Do not extrapolate directly to retained infected implants.",
+      "url": "https://doi.org/10.1016/S0140-6736(14)61233-2"
+    },
+    {
+      "id": "10.1093/cid/ciae436",
+      "pmid": "39688553",
+      "title": "Spinal implant infection: why source control and treatment duration matter",
+      "date": "2024-12-17",
+      "journal": "Clinical Infectious Diseases",
+      "category": "Metalwork",
+      "review_state": "ai-appraised",
+      "status": "AI-appraised · abstract and publisher excerpts · not clinician validated",
+      "summary": "A state-of-the-art review favours debridement with retention of stable implants and prolonged therapy, commonly at least twelve weeks, with selective suppression when source control is limited.",
+      "critique": "Narrative review, not a randomised comparison or formal guideline. Much of the evidence is indirect from prosthetic joint infection or low-level spinal cohorts. Selection bias and variable source control limit inference about optimal duration. Two corrections are listed by the publisher (ciaf013 and ciaf224); their contents require review before a definitive appraisal.",
+      "url": "https://doi.org/10.1093/cid/ciae436"
+    },
+    {
+      "id": "10.1093/cid/civ482",
+      "pmid": "26229122",
+      "title": "Native vertebral osteomyelitis: the IDSA diagnostic and treatment framework",
+      "date": "2015",
+      "journal": "Clinical Infectious Diseases",
+      "category": "Guidelines",
+      "review_state": "ai-appraised",
+      "status": "AI-appraised · guideline excerpts · not clinician validated",
+      "summary": "The guideline supports MRI, blood cultures and selected image-guided sampling, with six weeks of treatment for most bacterial native vertebral osteomyelitis.",
+      "critique": "Many recommendations are supported by low-certainty evidence. This is historical native-infection guidance, not an implant infection guideline; compare with subsequent evidence and international recommendations. Formal AGREE II appraisal and current supersession check are pending.",
+      "url": "https://doi.org/10.1093/cid/civ482"
+    }
+  ]
+}
