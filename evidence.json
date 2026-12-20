@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:37:56+00:00",
+  "updated": "2026-12-20T05:55:18+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -958,6 +958,183 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.3389/fmed.2026.1919491"
+    },
+    {
+      "id": "10.1186/s13018-026-07446-3",
+      "doi": "10.1186/s13018-026-07446-3",
+      "pmid": "43207040",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Machine-learning-derived CT morphometric phenotypes are associated with survival, postoperative morbidity, and follow-up functional status in malignant spinal disease.",
+      "date": "2026-12-17",
+      "journal": "Journal of orthopaedic surgery and research",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1186/s13018-026-07446-3"
+    },
+    {
+      "id": "10.3389/fmed.2026.2007183",
+      "doi": "10.3389/fmed.2026.2007183",
+      "pmid": "43201083",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "&lt;i&gt;Prevotella disiens&lt;/i&gt; spondylodiscitis: a case report.",
+      "date": "2026-12-02",
+      "journal": "Frontiers in medicine",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fmed.2026.2007183"
+    },
+    {
+      "id": "10.21203/rs.3.rs-11766531/v1",
+      "doi": "10.21203/rs.3.rs-11766531/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Development and validation of a prediction model for surgical site infection after spinal surgery, with a microbiological audit: a single- centre retrospective cohort study and external validation in MIMIC-IV",
+      "date": "2026-12-16",
+      "journal": "Source metadata pending",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11766531/v1"
+    },
+    {
+      "id": "10.3389/fsurg.2026.1961057",
+      "doi": "10.3389/fsurg.2026.1961057",
+      "pmid": "43195094",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Development and clinical validation of a machine learning model for predicting surgical site infection after spine surgery based on the MIMIC-IV database.",
+      "date": "2026-12-01",
+      "journal": "Frontiers in surgery",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fsurg.2026.1961057"
+    },
+    {
+      "id": "10.12659/ajcr.955091",
+      "doi": "10.12659/ajcr.955091",
+      "pmid": "43200590",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Extreme Serum (1→3)-β-D-Glucan Elevation With Stool Candida glabrata Colonization and Clinically Suspected Vertebral Osteomyelitis: A Case Report.",
+      "date": "2026-12-17",
+      "journal": "The American journal of case reports",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.12659/ajcr.955091"
+    },
+    {
+      "id": "10.1111/apa.70867",
+      "doi": "10.1111/apa.70867",
+      "pmid": "43203790",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Towards Oral-Only Antibiotics for Uncomplicated Paediatric Spondylodiscitis.",
+      "date": "2026-12-17",
+      "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1111/apa.70867"
+    },
+    {
+      "id": "10.1136/bcr-2026-273716",
+      "doi": "10.1136/bcr-2026-273716",
+      "pmid": "43206084",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Thoracic epidural abscess presenting as abdominal pain with a positive Carnett's sign.",
+      "date": "2026-12-17",
+      "journal": "BMJ case reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1136/bcr-2026-273716"
+    },
+    {
+      "id": "10.1016/j.ijid.2026.109335",
+      "doi": "10.1016/j.ijid.2026.109335",
+      "pmid": "43192725",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Bartonella henselae transcatheter aortic valve endocarditis: report of two cases.",
+      "date": "2026-12-15",
+      "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.ijid.2026.109335"
+    },
+    {
+      "id": "10.64898/2026.12.09.772773",
+      "doi": "10.64898/2026.12.09.772773",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Detection of  <i>Enterococcus cecorum</i>  in broiler breeders and eggs: a potential source of chick exposure",
+      "date": "2026-12-13",
+      "journal": "Source metadata pending",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.64898/2026.12.09.772773"
+    },
+    {
+      "id": "10.1002/pmrj.70235",
+      "doi": "10.1002/pmrj.70235",
+      "pmid": "43207368",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Characteristics and health service use of adolescents with low back pain: Retrospective analysis of a national dataset.",
+      "date": "2026-12-17",
+      "journal": "PM & R : the journal of injury, function, and rehabilitation",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1002/pmrj.70235"
     }
   ]
 }
