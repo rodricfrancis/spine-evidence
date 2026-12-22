@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:19:42+00:00",
+  "updated": "2026-12-22T06:08:20+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1135,6 +1135,79 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1002/pmrj.70235"
+    },
+    {
+      "id": "10.1177/21925682261518536",
+      "doi": "10.1177/21925682261518536",
+      "pmid": "43215095",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Combined Diagnostic Value of Metagenomic Next-Generation Sequencing and Conventional Culture in Spinal Infections: A Large-Cohort Analysis of Clinical Factors Affecting Pathogen Detection.",
+      "date": "2026-12-19",
+      "journal": "Global spine journal",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/21925682261518536"
+    },
+    {
+      "id": "10.1016/j.radcr.2026.11.045",
+      "doi": "10.1016/j.radcr.2026.11.045",
+      "pmid": "43214379",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "&lt;i&gt;Fusarium&lt;/i&gt; thoracic spondylodiscitis in an immunocompromised patient: A rare case with imaging-pathologic correlation.",
+      "date": "2026-12-08",
+      "journal": "Radiology case reports",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.radcr.2026.11.045"
+    },
+    {
+      "id": "10.7759/cureus.119886",
+      "doi": "10.7759/cureus.119886",
+      "pmid": "43214837",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Spondylodiscitis Caused by Salmonella enterica in an Immunocompromised Patient.",
+      "date": "2026-11-18",
+      "journal": "Cureus",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.119886"
+    },
+    {
+      "id": "10.7759/cureus.119914",
+      "doi": "10.7759/cureus.119914",
+      "pmid": "43217578",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "source": "Europe PMC",
+      "title": "Brucella-Induced Infrarenal Aortic Mycotic Pseudoaneurysm With Extensive Mycotic Vasculitis.",
+      "date": "2026-11-18",
+      "journal": "Cureus",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.7759/cureus.119914"
     }
   ]
 }
