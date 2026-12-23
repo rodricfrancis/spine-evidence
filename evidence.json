@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:08:20+00:00",
+  "updated": "2026-12-23T06:07:16+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1208,6 +1208,126 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.7759/cureus.119914"
+    },
+    {
+      "id": "10.1016/j.bas.2026.107774",
+      "doi": "10.1016/j.bas.2026.107774",
+      "pmid": "43219663",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Clinical outcomes following posterior instrumentation for pyogenic spondylodiscitis with and without spinal epidural abscess: A retrospective cohort study.",
+      "date": "2026-12-11",
+      "journal": "Brain & spine",
+      "category": "Metalwork",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.bas.2026.107774"
+    },
+    {
+      "id": "10.1016/j.bas.2026.107751",
+      "doi": "10.1016/j.bas.2026.107751",
+      "pmid": "43219501",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Regression of spinal epidural abscess on magnetic resonance imaging after posterior fixation for pyogenic spondylodiscitis: A retrospective case series.",
+      "date": "2026-11-25",
+      "journal": "Brain & spine",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.bas.2026.107751"
+    },
+    {
+      "id": "PMID 43226396",
+      "doi": null,
+      "pmid": "43226396",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Spinal Transforaminal Endoscopic Surgery for Ventral Spinal Epidural Abscess Treatment in the Thoracolumbar Spine.",
+      "date": "2026-12-01",
+      "journal": "Pain physician",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226396/"
+    },
+    {
+      "id": "10.1080/17843286.2026.2779846",
+      "doi": "10.1080/17843286.2026.2779846",
+      "pmid": "43217810",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Spondylodiscitis and paravertebral abscess formation caused by &lt;i&gt;Peribacillus&lt;/i&gt; species: a case report.",
+      "date": "2026-12-20",
+      "journal": "Acta clinica Belgica",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1080/17843286.2026.2779846"
+    },
+    {
+      "id": "10.1016/j.clinthera.2026.11.010",
+      "doi": "10.1016/j.clinthera.2026.11.010",
+      "pmid": "43223820",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Pharmacovigilance of 4 Antibiotics Relevant to Spinal Implant Infection Management: A US Food and Drug Administration Adverse Event Reporting System Study With VigiBase Comparison.",
+      "date": "2026-12-21",
+      "journal": "Clinical therapeutics",
+      "category": "Metalwork",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1016/j.clinthera.2026.11.010"
+    },
+    {
+      "id": "10.21203/rs.3.rs-10429722/v1",
+      "doi": "10.21203/rs.3.rs-10429722/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Clinical and Neurological Outcomes After Surgery for Spontaneous Spondylodiscitis in a Single-Center Cohort of 46 Patients",
+      "date": "2026-12-21",
+      "journal": "Source metadata pending",
+      "category": "Surgery",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-10429722/v1"
+    },
+    {
+      "id": "10.21203/rs.3.rs-11179166/v1",
+      "doi": "10.21203/rs.3.rs-11179166/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Combined Aortic and Pulmonary Valve Infective Endocarditis due to Streptococcus gallolyticus with an Underlying Caecal Malignancy, Managed by Double Valve Replacement",
+      "date": "2026-12-21",
+      "journal": "Source metadata pending",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11179166/v1"
     }
   ]
 }
