@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:10:30+00:00",
+  "updated": "2026-12-25T06:13:25+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1362,6 +1362,59 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.46292/sci26-00036"
+    },
+    {
+      "id": "10.3390/reports9040426",
+      "doi": "10.3390/reports9040426",
+      "pmid": "43239370",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Isolated Hypoglossal Nerve Palsy Associated with a Probable Upper Cervical Spinal Epidural Abscess and Streptococcus Intermedius Bacteremia.",
+      "date": "2026-12-12",
+      "journal": "Reports (MDPI)",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/reports9040426"
+    },
+    {
+      "id": "10.21203/rs.3.rs-11705033/v1",
+      "doi": "10.21203/rs.3.rs-11705033/v1",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Incidence and Modifiable Risk Factors for Surgical Site Infection After Surgery for Spinal Metastases: A Systematic Review and Meta-Analysis",
+      "date": "2026-12-24",
+      "journal": "Source metadata pending",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11705033/v1"
+    },
+    {
+      "id": "10.3390/hematolrep18060088",
+      "doi": "10.3390/hematolrep18060088",
+      "pmid": "43238726",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Hematologic Remission at 20 Months Following Blinatumomab-Based Induction in an Older Patient with TP53-Mutated B-ALL and Prior Lenalidomide Exposure: A Case Report and Literature Review.",
+      "date": "2026-11-29",
+      "journal": "Hematology reports",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3390/hematolrep18060088"
     }
   ]
 }
