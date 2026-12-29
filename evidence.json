@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:00:26+00:00",
+  "updated": "2026-12-29T06:44:34+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1415,6 +1415,58 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.3390/hematolrep18060088"
+    },
+    {
+      "id": "PMID 28722920",
+      "doi": null,
+      "pmid": "28722920",
+      "publication_types": [
+        "Study Guide",
+        "Book"
+      ],
+      "source": "Europe PMC",
+      "title": "Spinal Epidural Abscess",
+      "date": "2026-12-16",
+      "journal": "Source metadata pending",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28722920/"
+    },
+    {
+      "id": "10.1155/cric/1539742",
+      "doi": "10.1155/cric/1539742",
+      "pmid": "43245549",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Prosthetic Valve Endocarditis Due to <i>Granulicatella</i> Presenting With Back Pain.",
+      "date": "2026-12-24",
+      "journal": "Case reports in cardiology",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1155/cric/1539742"
+    },
+    {
+      "id": "10.3389/fmed.2026.1978683",
+      "doi": "10.3389/fmed.2026.1978683",
+      "pmid": "43249653",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Preliminary development and internal validation of a routine-marker nomogram for distinguishing pyogenic spondylitis from spinal tuberculosis: a single-center retrospective study.",
+      "date": "2026-12-14",
+      "journal": "Frontiers in medicine",
+      "category": "Research",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fmed.2026.1978683"
     }
   ]
 }
