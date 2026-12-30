@@ -51,6 +51,19 @@
       "summary": "Zhu et al. retrospectively studied 290 patients at one Chinese centre. Positivity was 107/167 (64.1%) for mNGS, 49/257 (19.1%) for blood culture and 48/193 (24.9%) for tissue culture. Combined testing yielded 65.6–67.1%. Sequencing alone detected 15 tuberculosis and four Coxiella burnetii cases. Endpoint was test positivity, not independently adjudicated accuracy or cure.",
       "critique": "Different testing denominators and selective allocation limit comparisons; prior antibiotics, specimen type, contamination and reference-standard bias require full-text assessment. Follow-up and treatment impact not established from accessible abstract. Exploratory prediction model lacks external validation. Low confidence in comparative clinical utility; UK pathogen prevalence differs. Consider targeted sequencing after negative conventional investigations, retaining culture for susceptibility testing. No routine pathway change.",
       "url": "https://doi.org/10.1177/21925682261518536"
+    },
+    {
+      "id": "10.5194/jbji-11-715-2026",
+      "pmid": "43068347",
+      "title": "Concomitant endocarditis in spinal infection: coded prevalence and microbiological correlates",
+      "date": "2026-11-17",
+      "journal": "Journal of Bone and Joint Infection",
+      "category": "Diagnostics",
+      "review_state": "ai-appraised",
+      "status": "AI-appraised · publisher full text and PubMed · not clinician validated · reviewed 2026-12-30; targeted correction search negative, Crossmark not independently verified",
+      "summary": "Liu et al. analysed 1002 adults in a single US hospital electronic-record cohort. Coded endocarditis occurred in 97/1002 (9.68%); strict vertebral osteomyelitis subgroup 81/917 (8.83%). Adjusted odds ratios were 3.35 (95% CI 1.30–8.68) for enterococci, 5.25 (2.53–10.90) for streptococci and 4.03 (2.17–7.51) for repeated same-group positive cultures. Adjusted length-of-stay ratio 1.33 (1.14–1.55); adjusted mortality associations through one year were not significant.",
+      "critique": "Diagnosis codes rather than adjudicated Duke criteria define the endpoint; echocardiographic findings unavailable. Differential investigation, mixed infection phenotypes and residual confounding limit prevalence and causal inference. S. aureus association depended on model specification; do not use its nonsignificant primary estimate to omit endocarditis assessment. Repeated organism-group cultures are not necessarily persistent same-species bacteraemia. Low confidence in transportability of absolute prevalence to UK practice; supports vigilance rather than a validated screening rule. No formal risk-of-bias rating.",
+      "url": "https://doi.org/10.5194/jbji-11-715-2026"
     }
   ]
 }
