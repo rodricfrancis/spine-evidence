@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:44:34+00:00",
+  "updated": "2026-12-30T06:11:40+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1467,6 +1467,23 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.3389/fmed.2026.1978683"
+    },
+    {
+      "id": "10.1177/21925682261522378",
+      "doi": "10.1177/21925682261522378",
+      "pmid": "43250221",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "Variation in Pharmacologic Venous Thromboembolism Prophylaxis Following Elective Spine Surgery.",
+      "date": "2026-12-28",
+      "journal": "Global spine journal",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.1177/21925682261522378"
     }
   ]
 }
