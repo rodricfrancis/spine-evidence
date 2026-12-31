@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:11:40+00:00",
+  "updated": "2026-12-31T06:13:19+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1484,6 +1484,42 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.1177/21925682261522378"
+    },
+    {
+      "id": "10.3389/fsurg.2026.2010620",
+      "doi": "10.3389/fsurg.2026.2010620",
+      "pmid": "43255533",
+      "publication_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "source": "Europe PMC",
+      "title": "Case Report: nontraumatic pneumorrhachis associated with Staphylococcus capitis spondylodiscitis and spinal epidural abscess.",
+      "date": "2026-12-15",
+      "journal": "Frontiers in surgery",
+      "category": "Native infection",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3389/fsurg.2026.2010620"
+    },
+    {
+      "id": "10.3791/75922",
+      "doi": "10.3791/75922",
+      "pmid": "43257437",
+      "publication_types": [
+        "Video-Audio Media",
+        "Journal Article"
+      ],
+      "source": "Europe PMC",
+      "title": "From Diagnosis to Limb Salvage: Advances in the Management of Complex Limb Infections.",
+      "date": "2026-12-08",
+      "journal": "Journal of visualized experiments : JoVE",
+      "category": "Diagnostics",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.3791/75922"
     }
   ]
 }
