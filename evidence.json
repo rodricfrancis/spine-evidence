@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:13:19+00:00",
+  "updated": "2027-01-01T06:16:38+00:00",
   "articles": [
     {
       "id": "10.1016/S0140-6736(14)61233-2",
@@ -1520,6 +1520,23 @@
       "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
       "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
       "url": "https://doi.org/10.3791/75922"
+    },
+    {
+      "id": "10.64898/2026.12.31.26371817",
+      "doi": "10.64898/2026.12.31.26371817",
+      "pmid": null,
+      "publication_types": [
+        "Preprint"
+      ],
+      "source": "Europe PMC",
+      "title": "Use of hyperbaric oxygen therapy in patients diagnosed with surgical site infection after instrumented spinal fusion: A descriptive study using a large Japanese administrative database",
+      "date": "2026-12-31",
+      "journal": "Source metadata pending",
+      "category": "Prevention",
+      "status": "Automatically discovered · relevance and appraisal pending",
+      "summary": "Newly indexed candidate publication. Open the original source to assess relevance and findings.",
+      "critique": "Not yet appraised. Automated topic classification is provisional; no clinical recommendation is made.",
+      "url": "https://doi.org/10.64898/2026.12.31.26371817"
     }
   ]
 }
